@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <title>PORTFOLIO BY ADITIYA</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+ <nav class="navbar">
+  <ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Product</a></li>
+  </ul>
+ </nav>
+
+<!-- HERO / HOME -->
+<header id="home" class="hero">
+  <h1>Ditz Store</h1>
+  <p>Selamat Datang Di Web Portfolio Saya Penjualan ( Bisa berkembang )</p>
+  <button onclick="scrollToSection()">Lihat Product</button>
+</header>
+
+  <!-- ABOUT -->
+  <section id="about">
+  <div class="section-content">
+    <h2>About Me</h2>
+    <p>...</p>
+  </div>
+</section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <h2>Skill</h2>
+    <div class="skill-card">HTML</div>
+    <div class="skill-card">CSS</div>
+    <div class="skill-card">JavaScript</div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+  <h2>Product ( CONTOH )</h2>
+
+  <div class="project-slider">
+    <div class="project-slides">
+      <img src="DITZDRINK.png" alt="Project 1" class="zoomable">
+      <img src="leminalre.png" alt="Project 2" class="zoomable">
+      <img src="eskrim.png" alt="Project 3" class="zoomable">
+    </div>
+
+    <button class="prev">‹</button>
+    <button class="next">›</button>
+  </div>
+  
+ <!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+  <span class="close">&times;</span>
+  <img id="lightbox-img">
+</div>
+  
+</section>
+  
+  <script src="js/script.js"></script>
+</body>
+</html>
